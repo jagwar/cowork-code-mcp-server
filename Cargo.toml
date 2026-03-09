@@ -1,0 +1,16 @@
+[package]
+name = "cowork-code-mcp-server"
+version = "0.1.0"
+edition = "2024"
+description = "MCP server for real-time messaging between Claude Code and Claude Cowork"
+
+[dependencies]
+rmcp = { version = "1.1", features = ["server", "macros", "transport-io"] }
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rusqlite = { version = "0.32", features = ["bundled"] }
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1", features = ["v4"] }
+schemars = "0.8"
+anyhow = "1"
